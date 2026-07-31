@@ -1,0 +1,683 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 8105 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-07-31T19:56:51Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jerifer" at "2026-07-31T19:56:51.1821597Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15936, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              63668fd000b0452f9405bd974f9ea2a5
+  Correlation Id:          6111c19152d944fe569d60bd9a666194
+  External correlation Id: 1007547600353605432
+  Machine Id:              dS3EtZxZaNXPMG6Q99TsHubN9Pw=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jerifer" (connect: 0.01s, validation: 0.00s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jerifer-notifications" at "2026-07-31T19:56:51.2988086Z"
+[Licensing::Module] Licensing Background thread has ended after 0.12s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Multi_Sabios_Juego
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+55105
+-parentPid
+14540
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+02f5e26b-fe67-4fcb-8397-6d36f68387f5
+-analyticsLocalProjectId
+2a8ec5ce5a58d1643a288dd6903452d4
+-licensingIpc
+LicenseClient-Jerifer
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+1
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Multi_Sabios_Juego
+C:/Multi_Sabios_Juego
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [15288]  Target information:
+
+Player connection [15288]  * "[IP] 192.168.1.41 [Port] 0 [Flags] 2 [Guid] 3396228395 [EditorId] 3396228395 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-Q024LD0) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [15288] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [15288] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 1
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 7.25 ms, found 4 plugins.
+Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Multi_Sabios_Juego/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 11.1]
+    Renderer:        Intel(R) HD Graphics 4400 (ID=0x41e)
+    Vendor:          Intel
+    VRAM:            2048 MB
+    App VRAM Budget: 2048 MB
+    Driver:          20.19.15.4364
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56492
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674162050282-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.007540 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.700 seconds
+Domain Reload Profiling: 1715ms
+	BeginReloadAssembly (242ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (125ms)
+	LoadAllAssembliesAndSetupDomain (607ms)
+		LoadAssemblies (235ms)
+		AnalyzeDomain (455ms)
+			TypeCache.Refresh (452ms)
+				TypeCache.ScanAssembly (427ms)
+	FinalizeReload (703ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			BeforeProcessingInitializeOnLoad (179ms)
+			ProcessInitializeOnLoadAttributes (177ms)
+			ProcessInitializeOnLoadMethodAttributes (171ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 3.64 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 3.17 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.949 seconds
+Domain Reload Profiling: 2399ms
+	BeginReloadAssembly (379ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (124ms)
+	LoadAllAssembliesAndSetupDomain (901ms)
+		LoadAssemblies (603ms)
+		AnalyzeDomain (336ms)
+			TypeCache.Refresh (262ms)
+				TypeCache.ScanAssembly (239ms)
+			BuildScriptInfoCaches (65ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (950ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			BeforeProcessingInitializeOnLoad (167ms)
+			ProcessInitializeOnLoadAttributes (370ms)
+			ProcessInitializeOnLoadMethodAttributes (134ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.76 ms, found 4 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 3737 unused Assets / (1.1 MB). Loaded Objects now: 4340.
+Memory consumption went from 235.2 MB to 234.1 MB.
+Total: 11.025700 ms (FindLiveObjects: 0.945400 ms CreateObjectMapping: 1.936700 ms MarkObjects: 6.248200 ms  DeleteObjects: 1.890300 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.71 ms, found 4 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 4340.
+Memory consumption went from 231.1 MB to 231.1 MB.
+Total: 10.238600 ms (FindLiveObjects: 0.435100 ms CreateObjectMapping: 0.605800 ms MarkObjects: 9.177900 ms  DeleteObjects: 0.017000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:02.2727472Z
+  Time since last request: 1220869.3646199000068 seconds.
+  importAddress: GUID: 5a1dfa85aeb243440a792cbcba3304c6 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 16.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5a1dfa85aeb243440a792cbcba3304c6 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 16.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5a1dfa85aeb243440a792cbcba3304c6' -> (Import Result ID: '3ec9ef24f30c6dee466637e4340867b7') in 1.368 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2801aa6b848ab94710622120d3e92b16 DependenciesID=b402e05c39764d7215fccdb4496b7cdd StaticDependenciesID=d044a179ebcbcab86d713c2c59eb4eee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.6506166Z
+  Time since last request: 0.0003957 seconds.
+  importAddress: GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aa4d314bf0e17cf4c8497a254fae2734' -> (Import Result ID: 'ad8223755ca6a726889f265e4b647498') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d0537c465fbcb68ba21bc8138aaeb7b DependenciesID=b6e88464c306bf2b2677812d4b92803e StaticDependenciesID=b99d20cf518e32b5536350835ec7ecc4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.6783706Z
+  Time since last request: 0.0005593 seconds.
+  importAddress: GUID: 7ee2f24c4a3beda469eb6941a36841b9 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/PUNTOS TOTALES.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7ee2f24c4a3beda469eb6941a36841b9 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/PUNTOS TOTALES.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7ee2f24c4a3beda469eb6941a36841b9' -> (Import Result ID: '4f742fd7d95356564b3307e854af8039') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d71ddd6e2a097051e42858a6714decf6 DependenciesID=a3a9835a8c5d8f052a82e6131fa4254a StaticDependenciesID=9e2212db7a41e67936d80a4c354da482 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.7125518Z
+  Time since last request: 0.0000272 seconds.
+  importAddress: GUID: 0fc68a156e5ec6c44acd66dc40bf0666 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0fc68a156e5ec6c44acd66dc40bf0666 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0fc68a156e5ec6c44acd66dc40bf0666' -> (Import Result ID: '03d51e25468f1260de16a4464e3ee5da') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=914b42a4e18a0df905d57ea16cd236ca DependenciesID=435f4e931956ac900089605311213735 StaticDependenciesID=89ddfc97074775e1e77422c239d2f003 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.7252963Z
+  Time since last request: 0.0006593 seconds.
+  importAddress: GUID: d67bb8e29a249e74ea3537e6fc75c719 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 29.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d67bb8e29a249e74ea3537e6fc75c719 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 29.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d67bb8e29a249e74ea3537e6fc75c719' -> (Import Result ID: 'd5f745cd68f3d5b6c4413a3c79195687') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=090dd091a6e7621dcb8ee7d366e188f2 DependenciesID=ff956dae1896cba295061e317c0fbe20 StaticDependenciesID=8e76fa2e169b67470b5006c5343ed813 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.7681313Z
+  Time since last request: 0.0090377 seconds.
+  importAddress: GUID: 2194d69799050ee47a9cfd32373cc16d - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/870.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2194d69799050ee47a9cfd32373cc16d - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/870.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2194d69799050ee47a9cfd32373cc16d' -> (Import Result ID: 'ab8f1d033f95742ef8543b368443c6f1') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=991b068a34e8626de0bb0d8ab2d1a293 DependenciesID=764c972065650605e9d41e0b0aaa684f StaticDependenciesID=a1a51ea7f89f8a2e9f4d14ba1bd83bbe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.8501917Z
+  Time since last request: 0.0000346 seconds.
+  importAddress: GUID: 557feade05650aa4ead6a5f615b1bedd - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 17.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 557feade05650aa4ead6a5f615b1bedd - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 17.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 557feade05650aa4ead6a5f615b1bedd' -> (Import Result ID: 'd3a3f69b4e2dd58e8c372eba5645a932') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0abee6456ba51ac586ba17d8a4b1e9ec DependenciesID=f73b903f99bcdfb349a7a81145524e0d StaticDependenciesID=a0b25dd2c0581eab780fb0115071af08 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.903869Z
+  Time since last request: 0.0008436 seconds.
+  importAddress: GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c' -> (Import Result ID: 'f6ff614d1b30735b24334f0354e37327') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20d772087874768d6b081c6e6187d6cc DependenciesID=c5f9b6302f43d88adbb44f6eeab43b75 StaticDependenciesID=b904a25a42a7b2022fe88172ed701347 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:03.9673965Z
+  Time since last request: 0.0015169 seconds.
+  importAddress: GUID: 049d3af384622ca409514b8007bdd1db - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 049d3af384622ca409514b8007bdd1db - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 049d3af384622ca409514b8007bdd1db' -> (Import Result ID: 'c5b5e3759c0be552c326bc4968e33cee') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5aa619d85bdcbfa139d83cf8347b44d1 DependenciesID=504ed0a21743feb2e4c703830e5f1a47 StaticDependenciesID=627006be46b03f9766b490ff9b1331c9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.0043318Z
+  Time since last request: 0.0000367 seconds.
+  importAddress: GUID: 195bdf1609b88aa499a2221858150b3e - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 25.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 195bdf1609b88aa499a2221858150b3e - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 25.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 195bdf1609b88aa499a2221858150b3e' -> (Import Result ID: '3f046f22468356f7182f7f87a2bd9c21') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=378df0afc2175f347d1dc545883b7be4 DependenciesID=bd33e7a6bde40e3380c08aa44bee2060 StaticDependenciesID=4a92ef018e57bb9d61c20ad4556922ae 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.0369855Z
+  Time since last request: 0.0000257 seconds.
+  importAddress: GUID: 70b8dcc8ef1ebb24f8de0d9b7cb15329 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 28.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70b8dcc8ef1ebb24f8de0d9b7cb15329 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 28.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70b8dcc8ef1ebb24f8de0d9b7cb15329' -> (Import Result ID: '0457e9c503dbbcf9ec78d81a7f87b55b') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09bada74aea4d1cb88bbc8e410e2396e DependenciesID=a05222cf03db8c1dcaafc98569d3f6ce StaticDependenciesID=e48c5206693ab0080fac7352150cda0f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.0738238Z
+  Time since last request: 0.0016997 seconds.
+  importAddress: GUID: 63ebf90c37f15374c955574963f8e597 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 13.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 63ebf90c37f15374c955574963f8e597 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 13.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 63ebf90c37f15374c955574963f8e597' -> (Import Result ID: '396234952fa6d3a05752ad52bc834eef') in 0.045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cfc74fdc323a013056b321c2bebdd9cd DependenciesID=7d8475f8b6815d5d344f89c6b712f892 StaticDependenciesID=f200e1cdf4038c4ebf893942c1564679 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.1223246Z
+  Time since last request: 0.0005398 seconds.
+  importAddress: GUID: 73e3ec202de7260489183d0388411315 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Ellipse 4.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 73e3ec202de7260489183d0388411315 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Ellipse 4.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 73e3ec202de7260489183d0388411315' -> (Import Result ID: '6366a54659c6491aa0fd6c60ff238e83') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e2333b014cb196735fd3cbf775cc6d8f DependenciesID=3e742f0a55ce51f58bc168306372899e StaticDependenciesID=9334cd5ea75f7714800b03eae878b4dc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.1897514Z
+  Time since last request: 0.0016445 seconds.
+  importAddress: GUID: fe3cf8fd6631f5a40819c4722d1caa56 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Jose_F4.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fe3cf8fd6631f5a40819c4722d1caa56 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Jose_F4.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fe3cf8fd6631f5a40819c4722d1caa56' -> (Import Result ID: 'c1e8c37399ec979841e5ffe41d8425e9') in 0.051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be5b8416f3073bcf00001b5b5210a04e DependenciesID=d647b0b72de94fe620e1213ce52f6421 StaticDependenciesID=e934dcbef27e686bdd0264b1f4a77327 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.243997Z
+  Time since last request: 0.0006073 seconds.
+  importAddress: GUID: d99a0e6ba4dff9a4f92f8f61ee529b95 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Toca tu respuesta.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d99a0e6ba4dff9a4f92f8f61ee529b95 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Toca tu respuesta.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d99a0e6ba4dff9a4f92f8f61ee529b95' -> (Import Result ID: 'bb8b165779262351fefb8f05a800443b') in 0.076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e7403a429c93b2b9d4c08e2228079b9 DependenciesID=67f365f50d054993685a3fbc98d3681c StaticDependenciesID=907553ae3f95c4ff0f14c37fbad18790 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.322569Z
+  Time since last request: 0.000645 seconds.
+  importAddress: GUID: f0f1960ea89c8e84bb6e3b8740fa8e39 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 9.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f0f1960ea89c8e84bb6e3b8740fa8e39 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 9.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f0f1960ea89c8e84bb6e3b8740fa8e39' -> (Import Result ID: '918f30706ac0baba0e00461470f7bcfd') in 0.345 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd28c0fb53d7155979c7f11b3263bc52 DependenciesID=e90458c503b064c00bd4aff275f657d4 StaticDependenciesID=052df2fa20e88583b0168be47429350a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.669694Z
+  Time since last request: 0.0008026 seconds.
+  importAddress: GUID: 6fa9a2af58247364aa41dde7fae63f92 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 22.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6fa9a2af58247364aa41dde7fae63f92 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 22.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6fa9a2af58247364aa41dde7fae63f92' -> (Import Result ID: 'b483a5efe00c0a0f815dcbbc8dfeffac') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e04553bab2f4d644f1e7b249d4e590d4 DependenciesID=9320a8dbfd40ac7f221c32da979a1858 StaticDependenciesID=ccd82cfc35b2ebbae37b6c2f8f98c5f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.7026793Z
+  Time since last request: 0.0007759 seconds.
+  importAddress: GUID: 3b0c5554845c6d24da4414eed72c66c5 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 10.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3b0c5554845c6d24da4414eed72c66c5 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 10.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3b0c5554845c6d24da4414eed72c66c5' -> (Import Result ID: '626008d8736b55de9eeee40acd1560aa') in 0.084 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b0e83ef4c9f32c02f6fd8e03fa89b70 DependenciesID=c72468f4ede1bb47509762735ad4fa09 StaticDependenciesID=cf1fd251b41ae53859cd333412460122 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.7884809Z
+  Time since last request: 0.0004999 seconds.
+  importAddress: GUID: 053ce5a912228a340b7598d089675c36 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 14.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 053ce5a912228a340b7598d089675c36 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 14.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 053ce5a912228a340b7598d089675c36' -> (Import Result ID: '4cc571238cd32306ceb712c49d0f1bef') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d60174e4fcd5c1c9c71ec26349ec2378 DependenciesID=068fffba0c84b1eba389ce0bad500d44 StaticDependenciesID=a067632618b58d33f14ceb93d02fe518 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.8185995Z
+  Time since last request: 0.0005322 seconds.
+  importAddress: GUID: c17aeb0df77877d4bb5ec9eea1fb0d52 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 27.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c17aeb0df77877d4bb5ec9eea1fb0d52 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 27.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c17aeb0df77877d4bb5ec9eea1fb0d52' -> (Import Result ID: '723442814eec47c6a6fd8d68bfae229b') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=322c588ec9f5b11c4500e908e67acc75 DependenciesID=20a5ecfee3680310d8756962c7927592 StaticDependenciesID=b927fc530a6dc5f415040f16f116f7d5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.8660593Z
+  Time since last request: 0.0000753 seconds.
+  importAddress: GUID: 477057e526595b9409a612ebed2381ea - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/¡PARTIDA TERMINADA!.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 477057e526595b9409a612ebed2381ea - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/¡PARTIDA TERMINADA!.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 477057e526595b9409a612ebed2381ea' -> (Import Result ID: 'b2d591d577959073367a457052aa69cc') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc86e0c04da109ae259ef671b8ae9f09 DependenciesID=f0d4fdb5c608c868d919b4593aee60f5 StaticDependenciesID=9cc3a9ec29b5bead4eddf9e40ba5a622 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:04.9473965Z
+  Time since last request: 0.0023117 seconds.
+  importAddress: GUID: 5a1dfa85aeb243440a792cbcba3304c6 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 16.png - Importer: PreviewImporter
+Importing 'GUID: 5a1dfa85aeb243440a792cbcba3304c6 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 16.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5a1dfa85aeb243440a792cbcba3304c6' -> (Import Result ID: 'c73c791df619ea888ece0fff9bd03939') in 0.222 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8630ba714c499ac0c2cd46baebc22953 DependenciesID=8636c2215fcf2f72c42700a53eb95d94 StaticDependenciesID=45b2a2395dc51b2a8f7d4f4af62afda8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.1718102Z
+  Time since last request: 0.0005785 seconds.
+  importAddress: GUID: d99a0e6ba4dff9a4f92f8f61ee529b95 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Toca tu respuesta.png - Importer: PreviewImporter
+Importing 'GUID: d99a0e6ba4dff9a4f92f8f61ee529b95 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Toca tu respuesta.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d99a0e6ba4dff9a4f92f8f61ee529b95' -> (Import Result ID: '7e8079eb8815e17cc04a546f790843a0') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eff8638f092eeb97369afd3a957e29a6 DependenciesID=7c31d1a4a9f681c08fb91ca3ae36a96c StaticDependenciesID=2bb083ed82b6280282fda7f1ba3f1fb4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.1905304Z
+  Time since last request: 0.0004602 seconds.
+  importAddress: GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: PreviewImporter
+Importing 'GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: aa4d314bf0e17cf4c8497a254fae2734' -> (Import Result ID: 'cea781158ae03bb4fa0d2cfb002b6984') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7a7f470bbaed957f3eb9308afc27c4fe DependenciesID=336ce1455d59f879704b1bb4c604840b StaticDependenciesID=dc239726976b6bf24028030724d1d6b7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.2075555Z
+  Time since last request: 0.0003697 seconds.
+  importAddress: GUID: 63ebf90c37f15374c955574963f8e597 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 13.png - Importer: PreviewImporter
+Importing 'GUID: 63ebf90c37f15374c955574963f8e597 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 13.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 63ebf90c37f15374c955574963f8e597' -> (Import Result ID: '7666ade8842660e91a79b6a76a85bbbf') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b4b8da34889eba56d3f6f141ef6f684 DependenciesID=6016b12c657ab321f281f9919cdc518d StaticDependenciesID=6677faf5395133bf44e4fb3aa5d4536e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.2230748Z
+  Time since last request: 0.000398 seconds.
+  importAddress: GUID: 3b0c5554845c6d24da4414eed72c66c5 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 10.png - Importer: PreviewImporter
+Importing 'GUID: 3b0c5554845c6d24da4414eed72c66c5 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 10.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3b0c5554845c6d24da4414eed72c66c5' -> (Import Result ID: '69e3b4cc79df72ade2d95ec5dbc57e4a') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ae794c7ea24a1bf203670b01f4028ef DependenciesID=e9433056f49d22c3b09c2239f8903f8d StaticDependenciesID=08ffe3dd2f2fb803411f4b28320c7237 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.2387166Z
+  Time since last request: 0.0003596 seconds.
+  importAddress: GUID: f0f1960ea89c8e84bb6e3b8740fa8e39 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 9.png - Importer: PreviewImporter
+Importing 'GUID: f0f1960ea89c8e84bb6e3b8740fa8e39 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 9.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f0f1960ea89c8e84bb6e3b8740fa8e39' -> (Import Result ID: '4aef6ed7b8c40dc0e465723c612e50ff') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53852ea34a9e9c070b91c6a813bc7ce2 DependenciesID=c54b731310cfbdd50f5e979a7f9d53d6 StaticDependenciesID=8313e1bcf8fceb0d7b390526a900acfd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.2512565Z
+  Time since last request: 0.000332 seconds.
+  importAddress: GUID: 557feade05650aa4ead6a5f615b1bedd - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 17.png - Importer: PreviewImporter
+Importing 'GUID: 557feade05650aa4ead6a5f615b1bedd - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 17.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 557feade05650aa4ead6a5f615b1bedd' -> (Import Result ID: 'f2981e0f69e8794187b6eb5b76b79d61') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=058fe8aa9e378edb920f5a966bd78fbb DependenciesID=05165dc5769c585a0dc602f0d393fc07 StaticDependenciesID=94b715c7544becc124deb15b62447174 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.263748Z
+  Time since last request: 0.0002192 seconds.
+  importAddress: GUID: 053ce5a912228a340b7598d089675c36 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 14.png - Importer: PreviewImporter
+Importing 'GUID: 053ce5a912228a340b7598d089675c36 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 14.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 053ce5a912228a340b7598d089675c36' -> (Import Result ID: '82c64bfa41ea874e4aa50b1750ad89b4') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b551330b4386fa1762f716412d72d8fa DependenciesID=028e4ff3dd5b05b6e44418412df97cf9 StaticDependenciesID=59799be1b1545b0ebdd4579195f6cacd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.2770067Z
+  Time since last request: 0.0001961 seconds.
+  importAddress: GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: PreviewImporter
+Importing 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c' -> (Import Result ID: '754a2f16d1ea0e7f445dab1567928185') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=371dd0016feff36d74ad15fd48531b4d DependenciesID=7bd3fdc8bfbb384e42dbc394d245099f StaticDependenciesID=84402ad6162b07a2e9cb76a201d4d23a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.6602352Z
+  Time since last request: 0.3710024 seconds.
+  importAddress: GUID: 2194d69799050ee47a9cfd32373cc16d - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/870.png - Importer: PreviewImporter
+Importing 'GUID: 2194d69799050ee47a9cfd32373cc16d - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/870.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2194d69799050ee47a9cfd32373cc16d' -> (Import Result ID: 'e36a65da703e594af80aab6e1b269136') in 0.251 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c58ce70610fe49b7af222a75dc4b804 DependenciesID=050b69287cfad04e5ba9885a6d369ff6 StaticDependenciesID=2da4165e35b1e57cbed683c40685b985 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.9157303Z
+  Time since last request: 0.0000425 seconds.
+  importAddress: GUID: d67bb8e29a249e74ea3537e6fc75c719 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 29.png - Importer: PreviewImporter
+Importing 'GUID: d67bb8e29a249e74ea3537e6fc75c719 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 29.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d67bb8e29a249e74ea3537e6fc75c719' -> (Import Result ID: '277d779f2a71f0b27baf5d8ac0d8f279') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0bda2edd48d09b9986c873326347472 DependenciesID=4f82f73a943eed97deb32168c07a8b36 StaticDependenciesID=905f6643c7384f45321d5932708406ca 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:05.9776192Z
+  Time since last request: 0.0005495 seconds.
+  importAddress: GUID: c17aeb0df77877d4bb5ec9eea1fb0d52 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 27.png - Importer: PreviewImporter
+Importing 'GUID: c17aeb0df77877d4bb5ec9eea1fb0d52 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 27.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c17aeb0df77877d4bb5ec9eea1fb0d52' -> (Import Result ID: '5b3e4545682a1addbcfd140041f35f6c') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66c7e3c508747582b8e954d1bb055f22 DependenciesID=4ace39a5dd05db0b96957649cb197fc3 StaticDependenciesID=a0c3ee0545689a03585882260a1d77ca 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.0284301Z
+  Time since last request: 0.0008619 seconds.
+  importAddress: GUID: 477057e526595b9409a612ebed2381ea - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/¡PARTIDA TERMINADA!.png - Importer: PreviewImporter
+Importing 'GUID: 477057e526595b9409a612ebed2381ea - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/¡PARTIDA TERMINADA!.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 477057e526595b9409a612ebed2381ea' -> (Import Result ID: '7ed03ad2a35d05c81713d70794b13825') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17cb4945e0cfe078c7790692c1c4296a DependenciesID=52461e108d12d5fc3c16d9259e68f5cc StaticDependenciesID=f7db00edb70010ca882f15a7691cad63 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.0607431Z
+  Time since last request: 0.0009542 seconds.
+  importAddress: GUID: 195bdf1609b88aa499a2221858150b3e - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 25.png - Importer: PreviewImporter
+Importing 'GUID: 195bdf1609b88aa499a2221858150b3e - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 25.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 195bdf1609b88aa499a2221858150b3e' -> (Import Result ID: 'e3c374f800e7a5dab4966831bfdfb39b') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c12866031be4e5b520aa328d4362b2f9 DependenciesID=13b4425ef15d296c4190f1fea91414c2 StaticDependenciesID=a044b3452d2773ece8b16df8b250df4b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.1023399Z
+  Time since last request: 0.000581 seconds.
+  importAddress: GUID: 6fa9a2af58247364aa41dde7fae63f92 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 22.png - Importer: PreviewImporter
+Importing 'GUID: 6fa9a2af58247364aa41dde7fae63f92 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 22.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6fa9a2af58247364aa41dde7fae63f92' -> (Import Result ID: '17265d8af24cde2568b7e1d415de2063') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07521c1af949e289abb90e7f18c4e993 DependenciesID=d55f04a58f5c5b79eaddac62218e8237 StaticDependenciesID=0fcbbd09eef2fe66c0e333cffd9c04d7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.142483Z
+  Time since last request: 0.0029056 seconds.
+  importAddress: GUID: fe3cf8fd6631f5a40819c4722d1caa56 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Jose_F4.png - Importer: PreviewImporter
+Importing 'GUID: fe3cf8fd6631f5a40819c4722d1caa56 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Jose_F4.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fe3cf8fd6631f5a40819c4722d1caa56' -> (Import Result ID: '5f7856a1c9fabc66bb3c4c246fc3fd90') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1f1b10111deb3b47de71dc765403239 DependenciesID=0b7162eba15a861cff10e638ab26b0e2 StaticDependenciesID=f0ac41862dd3e463c3edcd4823797a25 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.1626925Z
+  Time since last request: 0.000034 seconds.
+  importAddress: GUID: 73e3ec202de7260489183d0388411315 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Ellipse 4.png - Importer: PreviewImporter
+Importing 'GUID: 73e3ec202de7260489183d0388411315 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Ellipse 4.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 73e3ec202de7260489183d0388411315' -> (Import Result ID: '560fa10ca496f1beb28392f903df30ab') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=652ea6fb954c5f13edd0074e2260b3ed DependenciesID=642677deb33d8b5b9434aaa29814d44f StaticDependenciesID=b65502b55b5eb516a703efa5e998bc7f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.1991643Z
+  Time since last request: 0.0006794 seconds.
+  importAddress: GUID: 70b8dcc8ef1ebb24f8de0d9b7cb15329 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 28.png - Importer: PreviewImporter
+Importing 'GUID: 70b8dcc8ef1ebb24f8de0d9b7cb15329 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/Group 28.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70b8dcc8ef1ebb24f8de0d9b7cb15329' -> (Import Result ID: '497dc4fa50248b4250ce88c18921a9a3') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54f0ac7f2d86d94c7bee0851b49be492 DependenciesID=ee906a89441eb4ee59be856660cea346 StaticDependenciesID=b7d84deb6dadb5fe6af2b915fe359208 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T19:57:06.2331824Z
+  Time since last request: 0.0011911 seconds.
+  importAddress: GUID: 7ee2f24c4a3beda469eb6941a36841b9 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/PUNTOS TOTALES.png - Importer: PreviewImporter
+Importing 'GUID: 7ee2f24c4a3beda469eb6941a36841b9 - Path: Assets/Elementos_MultiSabios/Pantalla_resultado/PUNTOS TOTALES.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7ee2f24c4a3beda469eb6941a36841b9' -> (Import Result ID: 'cd3ba9e283fb853854dd0103b36b1a59') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be215b0d339abc69cbdff6da8a3fd62a DependenciesID=568d3cfdbb164ff11df5cecfd2a11ef9 StaticDependenciesID=6f092c48a916c52f5a9aab87c31d4c2d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:04:35.8941792Z
+  Time since last request: 449.62943739999997 seconds.
+  importAddress: GUID: 655e9008d52a1f6478ed74eaf3f4e7a3 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 655e9008d52a1f6478ed74eaf3f4e7a3 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 655e9008d52a1f6478ed74eaf3f4e7a3' -> (Import Result ID: 'd61433c9fe0b9864a225b944ba0314ed') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f27775c4523dfc5e19a93b2dc1011930 DependenciesID=199c4ec8604bbb1ad292bd691c114f38 StaticDependenciesID=ac7a25939f2850bdeeee89e1bf980000 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:04:36.5544934Z
+  Time since last request: 0.6257943 seconds.
+  importAddress: GUID: 655e9008d52a1f6478ed74eaf3f4e7a3 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1.png - Importer: PreviewImporter
+Importing 'GUID: 655e9008d52a1f6478ed74eaf3f4e7a3 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 655e9008d52a1f6478ed74eaf3f4e7a3' -> (Import Result ID: 'fbf21b6774354129af49e2d5d0e2061b') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e08201d156664cabe48c336ebcb0990 DependenciesID=6009b04b6231ad2ae12310c9dce3526b StaticDependenciesID=79d3599166216cff92de7de33dee940f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:05:39.326384Z
+  Time since last request: 62.7414526 seconds.
+  importAddress: GUID: eec33a8a095312040970045e7097106d - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1 (1).png - Importer: PreviewImporter
+Importing 'GUID: eec33a8a095312040970045e7097106d - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1 (1).png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: eec33a8a095312040970045e7097106d' -> (Import Result ID: 'ef2f74c3637d44af2c4930e57f48ef12') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae7be334b86d9403bacd4b961a4c80db DependenciesID=cee14cd6a02fc7029031d7bb7b7d0f1d StaticDependenciesID=e02114b57cb7793cf9c4804f397c4690 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:05:40.2480972Z
+  Time since last request: 0.833105 seconds.
+  importAddress: GUID: eec33a8a095312040970045e7097106d - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1 (1).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: eec33a8a095312040970045e7097106d - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Rectangle 1 (1).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: eec33a8a095312040970045e7097106d' -> (Import Result ID: 'a260375865e880ce0691dfe72e971e86') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6ff97beaf81d2a039e133f7204244f38 DependenciesID=e2b2c0bbb818d804a70afff991f2232e StaticDependenciesID=92a90c574481fcc81971d7d8d5f19494 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 3.29 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.853 seconds
+Domain Reload Profiling: 4485ms
+	BeginReloadAssembly (563ms)
+		DisableScriptedObjects (13ms)
+		CreateAndSetChildDomain (110ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (73ms)
+	initialDomainReloadingComplete (201ms)
+	LoadAllAssembliesAndSetupDomain (768ms)
+		LoadAssemblies (844ms)
+		AnalyzeDomain (26ms)
+			TypeCache.Refresh (13ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2863ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			BeforeProcessingInitializeOnLoad (288ms)
+			ProcessInitializeOnLoadAttributes (1313ms)
+			ProcessInitializeOnLoadMethodAttributes (700ms)
+			AfterProcessingInitializeOnLoad (59ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Refreshing native plugins compatible for Editor in 18.24 ms, found 4 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3735 unused Assets / (2.1 MB). Loaded Objects now: 4355.
+Memory consumption went from 234.5 MB to 232.4 MB.
+Total: 39.665400 ms (FindLiveObjects: 3.071400 ms CreateObjectMapping: 3.502400 ms MarkObjects: 21.519900 ms  DeleteObjects: 11.567400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.83 ms, found 4 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 4355.
+Memory consumption went from 232.5 MB to 232.5 MB.
+Total: 17.032100 ms (FindLiveObjects: 0.817500 ms CreateObjectMapping: 0.964300 ms MarkObjects: 14.930900 ms  DeleteObjects: 0.314500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:11:18.7113976Z
+  Time since last request: 338.40665489999998 seconds.
+  importAddress: GUID: 41ad5620cab1b2e41a04ae879df8ce59 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Vector 2.png - Importer: PreviewImporter
+Importing 'GUID: 41ad5620cab1b2e41a04ae879df8ce59 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Vector 2.png - Importer: PreviewImporter' with importer (PreviewImporter)

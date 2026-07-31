@@ -1,0 +1,30 @@
+[2026-07-31T21:32:33.338Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.3f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 7512 --ipc-path Unity-Upm-7512 -l 2 --log-file C:\\Multi_Sabios_Juego/Logs/upm.log
+[2026-07-31T21:32:33.413Z][INFO] IPC server started (IPC path=Unity-Upm-7512).
+[2026-07-31T21:32:33.413Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-7512.
+[2026-07-31T21:32:36.109Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:36.456Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:36.458Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-31T21:32:36.526Z][INFO] config:project:get-registries --> 200 (68 ms)
+[2026-07-31T21:32:36.689Z][INFO] project:list-packages --> 200 (580 ms)
+[2026-07-31T21:32:36.873Z][INFO] project:list-packages --> 200 (416 ms)
+[2026-07-31T21:32:41.000Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:41.046Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:41.352Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:41.439Z][INFO] project:list-packages --> 200 (438 ms)
+[2026-07-31T21:32:41.526Z][INFO] project:list-packages --> 200 (480 ms)
+[2026-07-31T21:32:41.589Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-07-31T21:32:41.597Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-07-31T21:32:41.673Z][INFO] project:list-packages --> 200 (321 ms)
+[2026-07-31T21:32:48.736Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:48.896Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-07-31T21:32:49.140Z][INFO] project:list-packages --> 200 (245 ms)
+[2026-07-31T21:32:50.310Z][INFO] project:list-packages --> 200 (1575 ms)

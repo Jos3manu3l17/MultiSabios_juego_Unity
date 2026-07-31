@@ -1,0 +1,999 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.3f1 (c2eb47b3a2a9) revision 12774215'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 8105 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jerifer" at "2026-07-31T20:42:04.9975416Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-07-31T20:42:04Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15936, path: "C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              53ae472048a442c692be0e366b5e04bb
+  Correlation Id:          6111c19152d944fe569d60bd9a666194
+  External correlation Id: 1691140817313292095
+  Machine Id:              dS3EtZxZaNXPMG6Q99TsHubN9Pw=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jerifer" (connect: 0.00s, validation: 0.00s, handshake: 0.11s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jerifer-notifications" at "2026-07-31T20:42:05.114104Z"
+[Licensing::Module] Licensing Background thread has ended after 0.12s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.3f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW6
+-projectPath
+C:/Multi_Sabios_Juego
+-logFile
+Logs/AssetImportWorkerHW6.log
+-srvPort
+55105
+-parentPid
+14540
+-analyticsCloudUserId
+4674162050282
+-analyticsCloudProjectId
+02f5e26b-fe67-4fcb-8397-6d36f68387f5
+-analyticsLocalProjectId
+2a8ec5ce5a58d1643a288dd6903452d4
+-licensingIpc
+LicenseClient-Jerifer
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+1
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Multi_Sabios_Juego
+C:/Multi_Sabios_Juego
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [11784]  Target information:
+
+Player connection [11784]  * "[IP] 192.168.1.41 [Port] 0 [Flags] 2 [Guid] 1952062400 [EditorId] 1952062400 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-Q024LD0) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [11784] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [11784] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 1
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 12.15 ms, found 4 plugins.
+Initialize engine version: 6000.5.3f1 (c2eb47b3a2a9)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Multi_Sabios_Juego/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 11.1]
+    Renderer:        Intel(R) HD Graphics 4400 (ID=0x41e)
+    Vendor:          Intel
+    VRAM:            2048 MB
+    App VRAM Budget: 2048 MB
+    Driver:          20.19.15.4364
+    Unified Memory Architecture
+    Cache Coherent UMA
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56764
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674162050282-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.3f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.018799 seconds.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.268 seconds
+Domain Reload Profiling: 3048ms
+	BeginReloadAssembly (485ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (59ms)
+	initialDomainReloadingComplete (225ms)
+	LoadAllAssembliesAndSetupDomain (982ms)
+		LoadAssemblies (478ms)
+		AnalyzeDomain (748ms)
+			TypeCache.Refresh (745ms)
+				TypeCache.ScanAssembly (706ms)
+	FinalizeReload (1274ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (26ms)
+			BeforeProcessingInitializeOnLoad (310ms)
+			ProcessInitializeOnLoadAttributes (287ms)
+			ProcessInitializeOnLoadMethodAttributes (421ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 6.30 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 6.58 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.925 seconds
+Domain Reload Profiling: 5095ms
+	BeginReloadAssembly (628ms)
+		DisableScriptedObjects (18ms)
+		CreateAndSetChildDomain (120ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (54ms)
+	initialDomainReloadingComplete (181ms)
+	LoadAllAssembliesAndSetupDomain (2282ms)
+		LoadAssemblies (1169ms)
+		AnalyzeDomain (1049ms)
+			TypeCache.Refresh (863ms)
+				TypeCache.ScanAssembly (814ms)
+			BuildScriptInfoCaches (165ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (1928ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (25ms)
+			BeforeProcessingInitializeOnLoad (310ms)
+			ProcessInitializeOnLoadAttributes (761ms)
+			ProcessInitializeOnLoadMethodAttributes (273ms)
+			AfterProcessingInitializeOnLoad (28ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 12.70 ms, found 4 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3737 unused Assets / (0.7 MB). Loaded Objects now: 4340.
+Memory consumption went from 235.2 MB to 234.6 MB.
+Total: 17.051700 ms (FindLiveObjects: 0.843900 ms CreateObjectMapping: 1.860800 ms MarkObjects: 12.184400 ms  DeleteObjects: 2.159400 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.2876612Z
+  Time since last request: 1223583.37953449995257 seconds.
+  importAddress: GUID: 7a4c4b5d7ffae4646b53e27c39ffc487 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_3.wav - Importer: PreviewImporter
+Importing 'GUID: 7a4c4b5d7ffae4646b53e27c39ffc487 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_3.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Curl error 3: URL rejected: Malformed input to a URL function
+Imported 'GUID: 7a4c4b5d7ffae4646b53e27c39ffc487' -> (Import Result ID: '14e4f9d73cc21a30d93f2808ec9de5f2') in 0.234 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5909edb74ff8750193c1b60919e03f4 DependenciesID=2bcd1d35f899450b9ecfc4dee120aa65 StaticDependenciesID=f3c5c049716b518cbc51ac41500d6c1c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.5348056Z
+  Time since last request: 0.0000664 seconds.
+  importAddress: GUID: b8cab79e81e870148a3ca59bbcf31d1e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_2.wav - Importer: PreviewImporter
+Importing 'GUID: b8cab79e81e870148a3ca59bbcf31d1e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_2.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b8cab79e81e870148a3ca59bbcf31d1e' -> (Import Result ID: '28a042578fbc5908f379151ba8cea7b1') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef9d758bbd40caecae4f90411b0169d3 DependenciesID=b1b2a341f9e8fdf2da41d3a6d3310f75 StaticDependenciesID=e681065171310a3c1ab2f915ab3acd13 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.5718479Z
+  Time since last request: 0.0031167 seconds.
+  importAddress: GUID: e5c0b5435124eee4a9bab0e4dc5c16b7 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_5.wav - Importer: PreviewImporter
+Importing 'GUID: e5c0b5435124eee4a9bab0e4dc5c16b7 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_5.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e5c0b5435124eee4a9bab0e4dc5c16b7' -> (Import Result ID: 'edfcb660eb147ae8a2e8bcb002b07dcc') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37b5907edacf89e1782aad2f7d5ce112 DependenciesID=43f407d93c465247b2e0e313bb974413 StaticDependenciesID=9391b2feff8e4d048b0d5931853f1b7c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.6104647Z
+  Time since last request: 0.0010091 seconds.
+  importAddress: GUID: 3d1fc54a2f6df7840a89b832c0c32427 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Negative_1.wav - Importer: PreviewImporter
+Importing 'GUID: 3d1fc54a2f6df7840a89b832c0c32427 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Negative_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3d1fc54a2f6df7840a89b832c0c32427' -> (Import Result ID: '3bd261595c7b1b16ac43709a77b08dfa') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13d872c3aee11d508e37c1ac0dd6814f DependenciesID=81749caa85921664c35afe0be7c5286b StaticDependenciesID=f912be9b4e1e175171f96bb23ae5c436 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.6412801Z
+  Time since last request: 0.0000876 seconds.
+  importAddress: GUID: 52104bc3637e70540be457e0ba1ba9cd - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Mouse_Huge_Generic_3.wav - Importer: PreviewImporter
+Importing 'GUID: 52104bc3637e70540be457e0ba1ba9cd - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Mouse_Huge_Generic_3.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 52104bc3637e70540be457e0ba1ba9cd' -> (Import Result ID: '3e1d6ea31d09f9810fe854582284ec6b') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0d19c6b70a886c7ada876176f98fd47 DependenciesID=69e9caccbe3193733da9e39c6cab0376 StaticDependenciesID=c3bc5af9c072bea2cdbb564bf8043dba 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.6810443Z
+  Time since last request: 0.0006624 seconds.
+  importAddress: GUID: 087224dd7ec352f42a3b950a07009a88 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Metallic_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 087224dd7ec352f42a3b950a07009a88 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Metallic_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 087224dd7ec352f42a3b950a07009a88' -> (Import Result ID: '103f68b26bd06c37841ccf76a8980307') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af84dc4d2cb88a516bab8133958e8676 DependenciesID=57a3d89c87d30cabe64ba40f3b32bbeb StaticDependenciesID=ba31991c1f8a5a2c8c74b327ed0a0061 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.7202915Z
+  Time since last request: 0.0020318 seconds.
+  importAddress: GUID: 0d54653003bc3524ab6b64cac060bd52 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_2.wav - Importer: PreviewImporter
+Importing 'GUID: 0d54653003bc3524ab6b64cac060bd52 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_2.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0d54653003bc3524ab6b64cac060bd52' -> (Import Result ID: 'cc7754258b73af559dbd23ea549156c4') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5cf41d1cd13cb8408ea23a896da2d294 DependenciesID=c46d4ff12bee7c92b6bc92f494c2d4d6 StaticDependenciesID=46d933b3b65d8a86c3e6db278ac4b824 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.7502902Z
+  Time since last request: 0.0053981 seconds.
+  importAddress: GUID: d267264bba550264ea43044cacfb9c62 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: d267264bba550264ea43044cacfb9c62 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d267264bba550264ea43044cacfb9c62' -> (Import Result ID: 'df3fdf484923e11277dad8d12108ea98') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43a6e7070d07f27c805768f2be479621 DependenciesID=e7dd7fb881517583ee628215a0ec7b85 StaticDependenciesID=922ed7fa46b35e4cdf7a98fc6275f85a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.8180566Z
+  Time since last request: 0.0039607 seconds.
+  importAddress: GUID: aebae0e89d575dc43ae340319487ef87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_2.wav - Importer: PreviewImporter
+Importing 'GUID: aebae0e89d575dc43ae340319487ef87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_2.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: aebae0e89d575dc43ae340319487ef87' -> (Import Result ID: 'e66b6c157cf0a8cca305a10ee97e319d') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7af0b65cc6b0acaf4d0d1d30c5f97638 DependenciesID=3b670c324df4c2f8fa3630dc454b1e8b StaticDependenciesID=1012e3679d9a94b1b7c869325158daea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.8816245Z
+  Time since last request: 0.0013822 seconds.
+  importAddress: GUID: 1dc2f2287b118ff45939a91b08a2244e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Single_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 1dc2f2287b118ff45939a91b08a2244e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Single_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1dc2f2287b118ff45939a91b08a2244e' -> (Import Result ID: '5e23137e82a7c88948013fa11170496f') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4947bd485b1db12220a418a06b64dd00 DependenciesID=b6c7be52b2e2bf36a2d6e6293bb0d785 StaticDependenciesID=3317f247b6db87c680d9a5b44c7575cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:16.9283908Z
+  Time since last request: 0.0020102 seconds.
+  importAddress: GUID: 818ceeca65489e14ab6864f21ac80fd5 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 818ceeca65489e14ab6864f21ac80fd5 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 818ceeca65489e14ab6864f21ac80fd5' -> (Import Result ID: 'a63abac8c6390fdbdacba8530c5e9628') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9042935211ad81bf7ca952b819d8c606 DependenciesID=e8891565c57325ea6080038c6ee41d60 StaticDependenciesID=80aae686789a828659dc001b62f1d2b1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:54.7500242Z
+  Time since last request: 37.7986144 seconds.
+  importAddress: GUID: f32d8d60f197f204ba10bab042d4cf87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: f32d8d60f197f204ba10bab042d4cf87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f32d8d60f197f204ba10bab042d4cf87' -> (Import Result ID: 'b63448d603872293b35cb16244370076') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34ac40117e50f468c37b6b22d742f6aa DependenciesID=51b0918b5d1c9f4f5520beb1ad845327 StaticDependenciesID=1c897a653f356080e4c613a08e4963ba 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:54.7936223Z
+  Time since last request: 0.0006289 seconds.
+  importAddress: GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Sharp_Single_Generic_1.wav - Importer: PreviewImporter
+Importing 'GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Sharp_Single_Generic_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef' -> (Import Result ID: 'dd97e6ae781d5e67f812e3378594b614') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62b015c9038133eed82bd0f717789e95 DependenciesID=2f1aa4104e801f846d7a76c620a330f8 StaticDependenciesID=b6656e11d3dfba3911516e6339369c3d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:54.8685272Z
+  Time since last request: 0.0036478 seconds.
+  importAddress: GUID: c6600c5491e54a044b5fa6d406a6e20b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_Open_1.wav - Importer: PreviewImporter
+Importing 'GUID: c6600c5491e54a044b5fa6d406a6e20b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_Open_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c6600c5491e54a044b5fa6d406a6e20b' -> (Import Result ID: '75080260f5b0dcf76702b06ac054e7a7') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f778a9438d1ac38e8c02c3d82e7d765 DependenciesID=6d6cc0d42286e468156c9f154df270a5 StaticDependenciesID=3366ee161205a31b165f2f64b135a6f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:42:54.9001058Z
+  Time since last request: 0.0005628 seconds.
+  importAddress: GUID: 333946845ce249d458dc4662051fba24 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_1.wav - Importer: PreviewImporter
+Importing 'GUID: 333946845ce249d458dc4662051fba24 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_1.wav - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 333946845ce249d458dc4662051fba24' -> (Import Result ID: '6a0f9a1b65a9d62815a1eec6365b0284') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67672e4f36c6cd7445c4d5a02bbc079e DependenciesID=ddb63073f1cd2e95dd367f35a38a626a StaticDependenciesID=d390568524b106f5a7951d147c7455a6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:48:10.7390725Z
+  Time since last request: 315.79536059999998 seconds.
+  importAddress: GUID: 3b0c5554845c6d24da4414eed72c66c5 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 10.png - Importer: PreviewImporter
+Importing 'GUID: 3b0c5554845c6d24da4414eed72c66c5 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 10.png - Importer: PreviewImporter' with importer (PreviewImporter)
+[Licensing::Client] Successfully resolved entitlement details
+Imported 'GUID: 3b0c5554845c6d24da4414eed72c66c5' -> (Import Result ID: 'f1844aa066facae90414ea713841c1f6') in 0.105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7a0896b0dfba19610b21e74237b5802 DependenciesID=afd76472fe9a488617cef24add0a7256 StaticDependenciesID=b9d9a7789b12e027eed0b27c9192561c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:48:10.8485641Z
+  Time since last request: 0.0003596 seconds.
+  importAddress: GUID: 5a1dfa85aeb243440a792cbcba3304c6 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 16.png - Importer: PreviewImporter
+Importing 'GUID: 5a1dfa85aeb243440a792cbcba3304c6 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 16.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5a1dfa85aeb243440a792cbcba3304c6' -> (Import Result ID: 'f9083fd8c7f0ddc28e5e000b8f2aed5f') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0e5fae9e067a5e5fcd529e5007c02d7 DependenciesID=4c7c4028f658e92d50bf5ca37343435b StaticDependenciesID=18bd303bf5f7d6dd8e173d86b213f526 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:48:10.9198694Z
+  Time since last request: 0.0004284 seconds.
+  importAddress: GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: PreviewImporter
+Importing 'GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: aa4d314bf0e17cf4c8497a254fae2734' -> (Import Result ID: '1a4fa00a5f87cd57838c21ba37b56e52') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8eee43baa40d43b652d8d92ec239cb02 DependenciesID=4a9bbd76d48487e6b379b8b7fa2bd3c5 StaticDependenciesID=55acee4d8a44581c9baa52aec23a198c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:48:10.9915967Z
+  Time since last request: 0.0003424 seconds.
+  importAddress: GUID: 053ce5a912228a340b7598d089675c36 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 14.png - Importer: PreviewImporter
+Importing 'GUID: 053ce5a912228a340b7598d089675c36 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 14.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 053ce5a912228a340b7598d089675c36' -> (Import Result ID: 'a975a0a3bde52a30af23ef72d066bf3b') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f1194a1b07d1d4bec144b3af25e52687 DependenciesID=206bb1787efe4e0505c48957078b2eaa StaticDependenciesID=b74c99535d1b4c1ab6d7033fce2b1db9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:48:11.0321007Z
+  Time since last request: 0.0021086 seconds.
+  importAddress: GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: PreviewImporter
+Importing 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c' -> (Import Result ID: '56410c954f520e1c5aa3812fb83f25ab') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b899c0ba65555e17d5401c55504065a DependenciesID=cb6cdc98122dbb1ce1c25e2ac5b03f69 StaticDependenciesID=810f37bdd892d0ff6894177b4c749d76 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:15.6509057Z
+  Time since last request: 124.594872 seconds.
+  importAddress: GUID: 446bb872cb0e3044bbf59c0a0a0a4adb - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy/SFX_UI_Click_Organic_Crispy_Negative_Error_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 446bb872cb0e3044bbf59c0a0a0a4adb - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy/SFX_UI_Click_Organic_Crispy_Negative_Error_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 446bb872cb0e3044bbf59c0a0a0a4adb' -> (Import Result ID: '1ce8e1072ad31e88102ac971a387529e') in 0.285 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd8331683cb3e8725c8dc80e51526824 DependenciesID=1c1fd4fe08c84b0d3c5e3667dcc710f3 StaticDependenciesID=a83634412f42d34e27726b46850c3d82 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:15.939021Z
+  Time since last request: 0.0011022 seconds.
+  importAddress: GUID: f32d8d60f197f204ba10bab042d4cf87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f32d8d60f197f204ba10bab042d4cf87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f32d8d60f197f204ba10bab042d4cf87' -> (Import Result ID: '165a126cbf335de3cfa9178b385356f1') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a72b35f3fbebc3666833b6b11b1a98bf DependenciesID=bc9401e30396c307129359f368bd8eac StaticDependenciesID=957218ed1c4edd625f25511e03479218 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:15.957137Z
+  Time since last request: 0.0011137 seconds.
+  importAddress: GUID: fcf77559b4c484b4bb499c9a95c32e21 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_Close_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fcf77559b4c484b4bb499c9a95c32e21 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_Close_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fcf77559b4c484b4bb499c9a95c32e21' -> (Import Result ID: '8305a159eaee26f7448e85fd12d2e3c2') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c37defe14e48d8071126360d37e3240 DependenciesID=20cf9675d4d1f60b029b5e10de96091c StaticDependenciesID=5629e04cf23bf162cf21f110d5de27c0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:15.9966831Z
+  Time since last request: 0.0153977 seconds.
+  importAddress: GUID: 23db2906a379567449187aa00968fc1b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 23db2906a379567449187aa00968fc1b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 23db2906a379567449187aa00968fc1b' -> (Import Result ID: 'ceb5c061c70b746a8c8021a5a895b31c') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89b6d17db3e341d2c1b680e593bca8bd DependenciesID=5fbadf2bfa31a26fb8496c60a1531fad StaticDependenciesID=feb43512ded38be9bfc640af0b9e73f9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.0239624Z
+  Time since last request: 0.0025837 seconds.
+  importAddress: GUID: 688b088e472e01143a9d638c977baee2 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Mouth_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 688b088e472e01143a9d638c977baee2 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Mouth_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 688b088e472e01143a9d638c977baee2' -> (Import Result ID: '977ef683b00ae3f7f6799fc9cc8c4f9a') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29cd30c9a6e969ecf887c73dda790f8e DependenciesID=b8a93b0e29a13ca807fce6529c083813 StaticDependenciesID=ebe6ed88ee6dc47ccf079ce158a9505f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.0458532Z
+  Time since last request: 0.0016034 seconds.
+  importAddress: GUID: b55801ad36548c14cb97e6f747a7dad3 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Group 3 (1).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b55801ad36548c14cb97e6f747a7dad3 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Group 3 (1).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b55801ad36548c14cb97e6f747a7dad3' -> (Import Result ID: '0b76c0e7bc6e2489780e2a9c1c416eb8') in 0.531 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb7bb62e2544ea03f352ae5a31dc0db5 DependenciesID=dcd6f8cdb61fa57432bdb353a68798cd StaticDependenciesID=ccd730487c8818dbb2174bc511a1407a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.5790006Z
+  Time since last request: 0.0006132 seconds.
+  importAddress: GUID: ae9ac757ba0b39e4f91369d167331c3e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Organic_Pop_Metallic_Negative_Locked_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ae9ac757ba0b39e4f91369d167331c3e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Organic_Pop_Metallic_Negative_Locked_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ae9ac757ba0b39e4f91369d167331c3e' -> (Import Result ID: 'e7c11689cf6d0cc82c15f82651d79df7') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4a9fec329dda800510b5fcdc1fd3b1dc DependenciesID=c1c5d6a09abd9d5a02deaa016ec8ed08 StaticDependenciesID=c7ccb53530aa0bbae61f9940e9603c36 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.6224924Z
+  Time since last request: 0.0000972 seconds.
+  importAddress: GUID: c0bab065919cfed46a8a238b32542c5c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Designed_Plastic_Pop_Coin_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c0bab065919cfed46a8a238b32542c5c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Designed_Plastic_Pop_Coin_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c0bab065919cfed46a8a238b32542c5c' -> (Import Result ID: 'bf034af61a3eff13a7bde5a0213f6488') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37ffd270ca152a8f9e02c2d190198352 DependenciesID=4b45d0aee8460796e5e992c82b18b1c8 StaticDependenciesID=d44c3ae8abbebda4eb5af3ef06ec8957 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.676756Z
+  Time since last request: 0.0000581 seconds.
+  importAddress: GUID: 0d54653003bc3524ab6b64cac060bd52 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0d54653003bc3524ab6b64cac060bd52 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0d54653003bc3524ab6b64cac060bd52' -> (Import Result ID: '2fb909385b5596909d372a21c8e5b053') in 0.079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73673417c212c856b066cfe88f1fe6eb DependenciesID=4323b16301bddbaa0113f13cc2b75f35 StaticDependenciesID=c03dfb17d8feb5b5630eea60c0391cb6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.758756Z
+  Time since last request: 0.000103 seconds.
+  importAddress: GUID: 975ecd8fa11a8504aa3bd2d0779d289a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 975ecd8fa11a8504aa3bd2d0779d289a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 975ecd8fa11a8504aa3bd2d0779d289a' -> (Import Result ID: '7e2d540f9e0b4d6cde82f1edf0a24d7c') in 0.133 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0aeeb3bed15a4b752586cd981b46dfbe DependenciesID=5e3cafc256d4e03dc53a37c67247dfd3 StaticDependenciesID=3aaf94843591461217d007148ac37bf2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.895366Z
+  Time since last request: 0.0000494 seconds.
+  importAddress: GUID: 397f887ca5a702240b4c9338fe65fb9c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_Open_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 397f887ca5a702240b4c9338fe65fb9c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_Open_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 397f887ca5a702240b4c9338fe65fb9c' -> (Import Result ID: '604a4051c6854a04d1ff6d6898bfe621') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7652d0d51467830fcf17a7a5d5cf849a DependenciesID=20cf83f50a1fa8c29f30fba2b2d5871f StaticDependenciesID=2ef4040ea64d7bb7a710ef286c8882a2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:16.9563646Z
+  Time since last request: 0.0000826 seconds.
+  importAddress: GUID: 58ffa0237009e644cba9dd13be2eeb53 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/v1.0 hecho por Jose Carreño.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 58ffa0237009e644cba9dd13be2eeb53 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/v1.0 hecho por Jose Carreño.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 58ffa0237009e644cba9dd13be2eeb53' -> (Import Result ID: '3011f6bf4b5efb77eccfdd564248f665') in 0.092 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e65acaf9a331a1f16ca6a06790ab4b39 DependenciesID=b6eeb39e0dada237b169560334ee1277 StaticDependenciesID=7cc7528130ea88b39704f46bdec332c1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.0593352Z
+  Time since last request: 0.0078956 seconds.
+  importAddress: GUID: 1ad78fd6586d8ba4c8a0e9cfe64d6d14 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thin_Negative_Back_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1ad78fd6586d8ba4c8a0e9cfe64d6d14 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thin_Negative_Back_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1ad78fd6586d8ba4c8a0e9cfe64d6d14' -> (Import Result ID: 'd018b1a38ce31f3964e7a65234264503') in 0.116 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2196e62648e859dbba785704c9b2fc13 DependenciesID=077d6b7eb28c9856c39263fb87f5e39b StaticDependenciesID=a2afea33a2fd23a99afcbc8c22e4e5f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.1878408Z
+  Time since last request: 0.0101602 seconds.
+  importAddress: GUID: d267264bba550264ea43044cacfb9c62 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d267264bba550264ea43044cacfb9c62 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d267264bba550264ea43044cacfb9c62' -> (Import Result ID: 'dd25ea9463c0470ace11329e21e1cb98') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=394a4efb53f36e69d27704d278776e5c DependenciesID=671fcd1d1183a3f9b16bae239f8886d5 StaticDependenciesID=56fd5173f7ad67a421d3f4b70c4a3c16 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.2404413Z
+  Time since last request: 0.0008032 seconds.
+  importAddress: GUID: 13a03f2cfc06efa4e8c0295fc342abd7 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Wooden - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 13a03f2cfc06efa4e8c0295fc342abd7 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Wooden - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 13a03f2cfc06efa4e8c0295fc342abd7' -> (Import Result ID: 'c15e843c5481f0e5762bcf82d783cf5d') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e3ca3c47efaa359128835abb5dfbf79 DependenciesID=2e2a800657644f3dd1c9a4e0fdba8487 StaticDependenciesID=9a2f4b88bad310d59afab2820660cee3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.2702043Z
+  Time since last request: 0.0015318 seconds.
+  importAddress: GUID: c6600c5491e54a044b5fa6d406a6e20b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c6600c5491e54a044b5fa6d406a6e20b - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Generic_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c6600c5491e54a044b5fa6d406a6e20b' -> (Import Result ID: 'ad917f7b709ef3c6fa7615539ac652be') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0ce5f159a395fa2815f3e882440c505 DependenciesID=9d49e23755ba8d55b0c8899155e857c7 StaticDependenciesID=00050854b6be0cabf268bc73364d8ab6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.3585462Z
+  Time since last request: 0.0005154 seconds.
+  importAddress: GUID: 5acb2ed8ebe40cc4c849e5c8feafd3d0 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5acb2ed8ebe40cc4c849e5c8feafd3d0 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5acb2ed8ebe40cc4c849e5c8feafd3d0' -> (Import Result ID: '35a9731c0a0baacbe19e8fc52173e123') in 0.076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=546e08be7aeafe1a7b712471fb4861e2 DependenciesID=3f6a0fa4a19888fc2afb0a8d659b0c48 StaticDependenciesID=0d86a5884572a63009dd10a3ab308799 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.4411458Z
+  Time since last request: 0.003453 seconds.
+  importAddress: GUID: 632b1c41f6a368540970d173af4f782f - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Designed_Pop_Mallet_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 632b1c41f6a368540970d173af4f782f - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Designed_Pop_Mallet_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 632b1c41f6a368540970d173af4f782f' -> (Import Result ID: 'e478914ef156b8db84be7f6d561ba605') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0d9b81607ec5339f1035ca3fbbf1203 DependenciesID=31b5147aa2f5951a2539cc86f30b64e4 StaticDependenciesID=beacbe8fd079ca61a505fc65a5ea9f95 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.4920624Z
+  Time since last request: 0.0010236 seconds.
+  importAddress: GUID: efc3f2eb62e42f44b849b70d51c2fe58 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thick_Negative_Close_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: efc3f2eb62e42f44b849b70d51c2fe58 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thick_Negative_Close_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: efc3f2eb62e42f44b849b70d51c2fe58' -> (Import Result ID: '4b526dfaa32141998587ee16aac54d69') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d2ac88e062d5e5feb5ce0e565b94638 DependenciesID=36a718cfefacc7dcff072aaf7c5338dc StaticDependenciesID=95c2f8297d67596382d5284e272ea268 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.5309406Z
+  Time since last request: 0.0012471 seconds.
+  importAddress: GUID: 8e746bda97a9f634f9c225c03bd4bfcb - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Pop_Negative_Locked_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8e746bda97a9f634f9c225c03bd4bfcb - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Pop_Negative_Locked_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8e746bda97a9f634f9c225c03bd4bfcb' -> (Import Result ID: '74d79d3208e4b48d59df3b2ec5120556') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ba80ecd265a0ea8b39f8d13c5942d6f DependenciesID=c58f78c9dc3d94d87a61f109ff3fdb59 StaticDependenciesID=6be1987c7837c65aa782d664d85dc534 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.5731655Z
+  Time since last request: 0.0006715 seconds.
+  importAddress: GUID: ae4250e9fb8f41043b06454d4f60f929 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Single_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ae4250e9fb8f41043b06454d4f60f929 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Single_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ae4250e9fb8f41043b06454d4f60f929' -> (Import Result ID: '4bffc8c19ccc37f01bd11bb0da1ddb15') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=766ac70d9745951bd8052ddf5ac85ef9 DependenciesID=346ee4c02e7f78d20f75324ab420e77b StaticDependenciesID=e9768aa0d1d5fe466d879a86e0dfb785 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.6076979Z
+  Time since last request: 0.0001874 seconds.
+  importAddress: GUID: 52104bc3637e70540be457e0ba1ba9cd - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Mouse_Huge_Generic_3.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 52104bc3637e70540be457e0ba1ba9cd - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Mouse_Huge_Generic_3.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 52104bc3637e70540be457e0ba1ba9cd' -> (Import Result ID: 'd3aad3ca529d9505a8964fae945ab26c') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c823f6470f65d76824fb8e77cf29ee8e DependenciesID=e7ba23f9adc568311cb47be27468494d StaticDependenciesID=cfaf7f50c530ee1cdd7f435a82105882 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.6710307Z
+  Time since last request: 0.0001015 seconds.
+  importAddress: GUID: ce1a2ee05ff3c6a48b176b13aee58505 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ce1a2ee05ff3c6a48b176b13aee58505 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ce1a2ee05ff3c6a48b176b13aee58505' -> (Import Result ID: 'a8440c0bf80acfdd733699f559603f19') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98ed354c3bcf92a829ca56940f75c978 DependenciesID=f2c0bcdb4d92c140d455254e4e48f8b8 StaticDependenciesID=ab797704a97116e290882090b576af57 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.7280953Z
+  Time since last request: 0.0133269 seconds.
+  importAddress: GUID: 287df1a6cc800064d974b2a00c2cf9fc - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 287df1a6cc800064d974b2a00c2cf9fc - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 287df1a6cc800064d974b2a00c2cf9fc' -> (Import Result ID: '70fe9ae0fc1924e093d753efdf250ea9') in 0.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8683b9c1f96dc30e9de6906bdfdf737 DependenciesID=0f843e6514232658f9c901e4d3165bfe StaticDependenciesID=55b0bd0afe5d86943750372aa5db7615 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.7782788Z
+  Time since last request: 0.0004911 seconds.
+  importAddress: GUID: 3d1fc54a2f6df7840a89b832c0c32427 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3d1fc54a2f6df7840a89b832c0c32427 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3d1fc54a2f6df7840a89b832c0c32427' -> (Import Result ID: '7179780991796795a83f4ec3d3e77807') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0078088eef5c511b24e724d204c48cd8 DependenciesID=ec46512ab2cdc11e35f7e964a690be5c StaticDependenciesID=e4ae255e351b202abb52f8df99e9e3fb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.8006932Z
+  Time since last request: 0.0021401 seconds.
+  importAddress: GUID: 2c27e0f020620d1439d65d3b752725de - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Organic_Pop_Thin_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2c27e0f020620d1439d65d3b752725de - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Organic_Pop_Thin_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2c27e0f020620d1439d65d3b752725de' -> (Import Result ID: '9b03ac33f591d886d087e8df0d58cc2a') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=125cc8ff2cb91603052db9ca703408d4 DependenciesID=9cc8fbd155fd9b5db58da61641094004 StaticDependenciesID=f3673c254858ec2fb5ad5273a8e26dfd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.8256065Z
+  Time since last request: 0.0006 seconds.
+  importAddress: GUID: 41ad5620cab1b2e41a04ae879df8ce59 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Vector 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 41ad5620cab1b2e41a04ae879df8ce59 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Vector 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 41ad5620cab1b2e41a04ae879df8ce59' -> (Import Result ID: 'd50fd798815d34151b1ffb455de1f6ff') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d76aca3944a645c3e5f995853620b5e DependenciesID=f73600cdc96d7eac6efb1056d29a88ab StaticDependenciesID=485406d1c280da260909a962794c131a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:17.8923377Z
+  Time since last request: 0.0006843 seconds.
+  importAddress: GUID: 333de100087d76b47ab4d06161f790c6 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Group 8 (1).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 333de100087d76b47ab4d06161f790c6 - Path: Assets/Elementos_MultiSabios/Pantalla_Inicio/Group 8 (1).png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 333de100087d76b47ab4d06161f790c6' -> (Import Result ID: 'c6a9380e6c11700d01392c3bbf8f1cc0') in 0.129 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b0e0df753b896361e1ca7950dc5b105 DependenciesID=8df39bff3e39ed974e404e0c3c7b0973 StaticDependenciesID=15b871811a47195d3abd7f87aba815a8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:18.0235985Z
+  Time since last request: 0.0007689 seconds.
+  importAddress: GUID: 3eab95774fe317a489c29e1075d3d6a2 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thin_Select_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3eab95774fe317a489c29e1075d3d6a2 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thin_Select_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3eab95774fe317a489c29e1075d3d6a2' -> (Import Result ID: '23ce5386b7c6a805da73ca44128e3a36') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76b689553361e324197326b4281bdf4e DependenciesID=930909ded302a0658c025d8c202ab032 StaticDependenciesID=794dd2d46906bd6f7962bcb79b75af63 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:18.0737089Z
+  Time since last request: 0.0008257 seconds.
+  importAddress: GUID: b2d5d7e57895b2745b155d240ed5a5a5 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b2d5d7e57895b2745b155d240ed5a5a5 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b2d5d7e57895b2745b155d240ed5a5a5' -> (Import Result ID: '64b6c4e1ff93fe6d083b05495599058e') in 0.183 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=966a865029da1e4199c74f82109ea996 DependenciesID=bf5cb16ee63ea7eea39c96277dec9705 StaticDependenciesID=916c188d10845aa9c38cfbdca2e39d90 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:18.2654894Z
+  Time since last request: 0.0081068 seconds.
+  importAddress: GUID: d70e29b1615f46f4793a5e19b8fe624c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d70e29b1615f46f4793a5e19b8fe624c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d70e29b1615f46f4793a5e19b8fe624c' -> (Import Result ID: 'f99baaceab6a52cb591e75308cb35361') in 0.045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84779d6277362d42db083eea31110b87 DependenciesID=c9741b9b33b70e412e8f729c650d7bac StaticDependenciesID=55c49224c9958f38b4fc2db731bab519 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:18.3178019Z
+  Time since last request: 0.0041656 seconds.
+  importAddress: GUID: 245965889d0a183438ef3478b27122c0 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 245965889d0a183438ef3478b27122c0 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Enter_Thick_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 245965889d0a183438ef3478b27122c0' -> (Import Result ID: '1335c1a7c5ea8b39273a0b22b9d28243') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b938b151757dc9f6f6002333b001bf68 DependenciesID=d341781ed96ac879bc6fa4928b3dad80 StaticDependenciesID=f84f0e28d689945fc2244f74f18437de 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:18.3805878Z
+  Time since last request: 0.0024676 seconds.
+  importAddress: GUID: 7abccce1359ba0d4a8421bcc212783c5 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Wooden/SFX_UI_Click_Organic_Wooden_Plastic_Negative_Back_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7abccce1359ba0d4a8421bcc212783c5 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Wooden/SFX_UI_Click_Organic_Wooden_Plastic_Negative_Back_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7abccce1359ba0d4a8421bcc212783c5' -> (Import Result ID: 'b72073078b758ecbca3dab64a5947b7b') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8e94f0b99142c1257ff647e6477407f DependenciesID=bbfaa3867278e2218f157b390f476629 StaticDependenciesID=8596c63692980a7f3d24534018eb3b07 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:18.6034029Z
+  Time since last request: 0.1926874 seconds.
+  importAddress: GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aa4d314bf0e17cf4c8497a254fae2734 - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 21.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aa4d314bf0e17cf4c8497a254fae2734' -> (Import Result ID: '93f39973037a2bb36137bf7f2071c165') in 0.668 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c637a74e0ccea6f485200d34976f7023 DependenciesID=c2869fa8848a2a4328450b2bf85b850b StaticDependenciesID=60a4609dfcadeecc03e52a4e014fb1ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.2817691Z
+  Time since last request: 0.0008552 seconds.
+  importAddress: GUID: 91d336ef3730ab948bf80f57be3e986a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Sharp_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 91d336ef3730ab948bf80f57be3e986a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Sharp_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 91d336ef3730ab948bf80f57be3e986a' -> (Import Result ID: '918c4bd51af3062f8263be6f5b61129a') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e3884f5a8f582170cc4e1d6a0848cf2 DependenciesID=1767986a81b5c6c19c24c166f89a70c0 StaticDependenciesID=beb25e71de6a1be50152bbe47e7ff6fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.3060308Z
+  Time since last request: 0.0006814 seconds.
+  importAddress: GUID: 5da10817ef5d7c343bdbfbfb1801da9e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Pop_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5da10817ef5d7c343bdbfbfb1801da9e - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Pop_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5da10817ef5d7c343bdbfbfb1801da9e' -> (Import Result ID: '4020037cc2a9f9a9213953ac922744f2') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=24d62ca53a1f346a1a6e21edeaf2aaa3 DependenciesID=7110c916ed7c58e7c2f9506f69d8bedd StaticDependenciesID=3dee88fe565c283c1844a3931a69401a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.324412Z
+  Time since last request: 0.0004412 seconds.
+  importAddress: GUID: 557feade05650aa4ead6a5f615b1bedd - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 17.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 557feade05650aa4ead6a5f615b1bedd - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 17.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 557feade05650aa4ead6a5f615b1bedd' -> (Import Result ID: '45187f36f0cbb9253da8a76b48911ed5') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a935930e08a3fb35c98f11109a5d400f DependenciesID=fedd840b1001b41059dcd2d4a1a473bc StaticDependenciesID=3cff4dfffa03ffbfc55fe32916d70e5c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.3985535Z
+  Time since last request: 0.0016962 seconds.
+  importAddress: GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Group 20.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f99c3b61515fdac4bbddd6bc9ff8da9c' -> (Import Result ID: '03963b60efe4c3b2cfd05214a56847cd') in 0.170 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86cfe96b125fe0b59a42ff2b0f7f6674 DependenciesID=9c58ea99d660be6491fe6ec58767d585 StaticDependenciesID=8d78c7145fe6f1b093233cb83ae8dd23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.5748984Z
+  Time since last request: 0.0020675 seconds.
+  importAddress: GUID: 333946845ce249d458dc4662051fba24 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 333946845ce249d458dc4662051fba24 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 333946845ce249d458dc4662051fba24' -> (Import Result ID: 'af4235060108bc944190a7137f947740') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9835d23d036db6f25acb3cef3b55dd0 DependenciesID=047f52be933e668c17cbccf21cfb9b3c StaticDependenciesID=4dea74b94cf455b3413dd20d24dfdcf2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.6533121Z
+  Time since last request: 0.0007257 seconds.
+  importAddress: GUID: 99001d6f0f253fd40b0c768f86436b29 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Designed_Pop_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 99001d6f0f253fd40b0c768f86436b29 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Designed_Pop_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 99001d6f0f253fd40b0c768f86436b29' -> (Import Result ID: '2ba1df12c90fde0f4e8692a49829d2b0') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad62ad2f5c7254e4a1a64ff33f977f66 DependenciesID=6c42631f05112e947814878bfdc7b4d9 StaticDependenciesID=437427f5241536fb7dd8d231bd3172be 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.684555Z
+  Time since last request: 0.0000592 seconds.
+  importAddress: GUID: 57e1f2f1d21957d4b9c43052a5ae927f - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Flangy_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 57e1f2f1d21957d4b9c43052a5ae927f - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Flangy_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 57e1f2f1d21957d4b9c43052a5ae927f' -> (Import Result ID: '841b86131a16a4bfd8dd16517c04a814') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07b7ed30578b4cf630aa317b11c53de2 DependenciesID=d307dfb815a20523ed6fe75a06db1497 StaticDependenciesID=12676c58e61e2021b1b024a2bc270061 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.7446804Z
+  Time since last request: 0.0000391 seconds.
+  importAddress: GUID: 44766caa059435f4fb71af84b2bea7e4 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 44766caa059435f4fb71af84b2bea7e4 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 44766caa059435f4fb71af84b2bea7e4' -> (Import Result ID: 'b914835692b8603e64467efee19fa643') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c94b16c6369435d3cee845fb5e260537 DependenciesID=4b94f46a8a20f72829845a62cf971a47 StaticDependenciesID=6107f518295d640727c28526fbdb2123 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.7830992Z
+  Time since last request: 0.0026176 seconds.
+  importAddress: GUID: 80d3799791748ac42b3ec097c17a2383 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Mouse_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 80d3799791748ac42b3ec097c17a2383 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Mouse_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 80d3799791748ac42b3ec097c17a2383' -> (Import Result ID: '0ceb1b1d65b1b646c3c578d8d0a9e609') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6918572414b2be3291d6479f0f5bf186 DependenciesID=26002f0af9e7fb8b2d8b9475e8683c28 StaticDependenciesID=90834aec9d01ab94c9957fa313261f66 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.8124893Z
+  Time since last request: 0.0002583 seconds.
+  importAddress: GUID: 89dc6bbba2ae6c54a9e835dbe6fbf288 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Space_Thick_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89dc6bbba2ae6c54a9e835dbe6fbf288 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Keyboard_Space_Thick_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89dc6bbba2ae6c54a9e835dbe6fbf288' -> (Import Result ID: '9f705d4cb33b0b5b30fef5023160c42c') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53948b8858483f06cfee198bb499611f DependenciesID=5bfa69ba7078c905b6443f2a95754f94 StaticDependenciesID=773ef437953040cb4456c8f2c015212c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.8447151Z
+  Time since last request: 0.0000502 seconds.
+  importAddress: GUID: 6c96f17621974ab469d71b6645c210ae - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Organic_Metallic_Plastic_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6c96f17621974ab469d71b6645c210ae - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Organic_Metallic_Plastic_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6c96f17621974ab469d71b6645c210ae' -> (Import Result ID: 'db8a0eb6fb800d5f74708b95f16cf570') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b5587e1d04cc0ed59ddd607f14dc906 DependenciesID=87490762139f44d73845a7995ce317b9 StaticDependenciesID=249300ec92399e77ca79716dc5a75bba 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:19.9069833Z
+  Time since last request: 0.0004248 seconds.
+  importAddress: GUID: 7b21b50f27a95224fa10e8f962ae17af - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Digital_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7b21b50f27a95224fa10e8f962ae17af - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Digital_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7b21b50f27a95224fa10e8f962ae17af' -> (Import Result ID: '0d954ff231fa92a2784fe3239b3136c0') in 0.157 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b44f32badfd25fd705c092bf43a3e5b6 DependenciesID=c584bb901e50c574a95d25fcd90de5a0 StaticDependenciesID=8a23899b5771e8fe976414b0c0778972 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.0667497Z
+  Time since last request: 0.0000383 seconds.
+  importAddress: GUID: 3fbec5a8ff835b34098436a9a752f675 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_4.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3fbec5a8ff835b34098436a9a752f675 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Generic_4.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3fbec5a8ff835b34098436a9a752f675' -> (Import Result ID: '3975a6a93dd0a7f71f463adcf40510a4') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=277cdf8f07af94c93cdfe9d82e610248 DependenciesID=6e7718d4b4681c106f2389b7cee96b49 StaticDependenciesID=4896f150fcf8b340b10781a21994385c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.1084915Z
+  Time since last request: 0.000095 seconds.
+  importAddress: GUID: 2b8670b132d29984c93743808adbfcb3 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Designed_Pop_Movement_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2b8670b132d29984c93743808adbfcb3 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Designed_Pop_Movement_Open_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2b8670b132d29984c93743808adbfcb3' -> (Import Result ID: 'e70b0a659a52003fb218f2ad28ccb216') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1bd3b493ae454b52a2cc73bf075c20f DependenciesID=eb6f4673f9222753740af70619bbd82f StaticDependenciesID=82c45b096873bff493f445289cfd13f4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.1820769Z
+  Time since last request: 0.0006831 seconds.
+  importAddress: GUID: e49874f19fdb7114bbf776cb9e5f53c0 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy/SFX_UI_Click_Organic_Crispy_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e49874f19fdb7114bbf776cb9e5f53c0 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy/SFX_UI_Click_Organic_Crispy_Thick_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e49874f19fdb7114bbf776cb9e5f53c0' -> (Import Result ID: 'dbf0c72522676c7f4445cf9611a23371') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07387d43748efc23a1552849e6159127 DependenciesID=d24eac026cf3643dcbc40ed68b3e0c37 StaticDependenciesID=e25cbaf654b95002d29e1c82ce21779e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.2520558Z
+  Time since last request: 0.0008409 seconds.
+  importAddress: GUID: 8f829940876ff2d45bd0eaaa967edf2c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Negative_Back_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8f829940876ff2d45bd0eaaa967edf2c - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Thin_Negative_Back_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8f829940876ff2d45bd0eaaa967edf2c' -> (Import Result ID: '7b37b2631c34864b8ccc87c260d2f11c') in 0.094 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1fa0c93589c1fef1a63602001e1d24bb DependenciesID=767841d545dcfdd4a01080881ae73a58 StaticDependenciesID=83fcc9dee2952eb7e7e2dea061b5df1e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.3739247Z
+  Time since last request: 0.0083225 seconds.
+  importAddress: GUID: 3863ffc05ef130743a6ef7bcbdef0df4 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3863ffc05ef130743a6ef7bcbdef0df4 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3863ffc05ef130743a6ef7bcbdef0df4' -> (Import Result ID: 'a4f53c193eb626ad36fd295576d3e9fe') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61c79f84c68ecbb86dd53780dd263f62 DependenciesID=d9f5f36d635f6b64bab92a132b6c4fef StaticDependenciesID=d8923b1c16d1e3201f5f967c900af5aa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.3997122Z
+  Time since last request: 0.0012129 seconds.
+  importAddress: GUID: 2ec14d07946c7fe429f08fc058e5b2f8 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thin_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2ec14d07946c7fe429f08fc058e5b2f8 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Sci-Fi/SFX_UI_Click_Designed_Scifi_Thin_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2ec14d07946c7fe429f08fc058e5b2f8' -> (Import Result ID: '7e8c699f3e832422ace4c700ab448785') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6bde18d03c34b951458b6be65bc83ebb DependenciesID=f0c5441f1482d3a53ac953e8b6cf7c13 StaticDependenciesID=0dacbc1c2ee39a3d57796874bda8dae2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.433341Z
+  Time since last request: 0.0019128 seconds.
+  importAddress: GUID: e12d4a9d886c63b439737c61ec9cad12 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Select_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e12d4a9d886c63b439737c61ec9cad12 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Thin_Select_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e12d4a9d886c63b439737c61ec9cad12' -> (Import Result ID: 'cc974c679dce46b62a7be39c49887eb4') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54fbcf37ee757ca5e2ff7c8e119474e5 DependenciesID=15b64fe3c2a90ba1be3f36c926445f6c StaticDependenciesID=a74a28cd997cf52ecd10b54fd3df8321 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.4788687Z
+  Time since last request: 0.0015336 seconds.
+  importAddress: GUID: 4e7ce19b0c9dda1458946554f940d3b8 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Wooden/SFX_UI_Click_Organic_Wooden_Plastic_Negative_Back_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4e7ce19b0c9dda1458946554f940d3b8 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Wooden/SFX_UI_Click_Organic_Wooden_Plastic_Negative_Back_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4e7ce19b0c9dda1458946554f940d3b8' -> (Import Result ID: '118de496087234d2ab8277af05c20406') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77428f434755bd67270a884e24bd3025 DependenciesID=0c5ec167a896ee0dd7bf52dedaa08176 StaticDependenciesID=0a084222c5ba2ed47be41d5d487b33ec 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.5116613Z
+  Time since last request: 0.0008549 seconds.
+  importAddress: GUID: f5c5f438581b89c4b96789e177c6254a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Dirty_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f5c5f438581b89c4b96789e177c6254a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Metallic/SFX_UI_Click_Designed_Metallic_Dirty_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f5c5f438581b89c4b96789e177c6254a' -> (Import Result ID: '606ebb834fcd65de0c10750aba890552') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=621a8b1db748c903dabb43418ec3cf74 DependenciesID=9104ec479f9d9ed5adfe464f3b432842 StaticDependenciesID=6396df8b4193645607e050a1643c5f4e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.5605745Z
+  Time since last request: 0.0003915 seconds.
+  importAddress: GUID: aebae0e89d575dc43ae340319487ef87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: aebae0e89d575dc43ae340319487ef87 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: aebae0e89d575dc43ae340319487ef87' -> (Import Result ID: '833920fb4f6c4a741a9cf4af7ed36f9b') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd727c615fdfd6c887c31def061fed4d DependenciesID=cef68e1a966acbee2b1e90a33585ee07 StaticDependenciesID=05c6742d9285142977f12bdafc44483b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.5986009Z
+  Time since last request: 0.0008993 seconds.
+  importAddress: GUID: b7cd703bfb101f4489fce92b8bbf68e1 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Organic_Liquid_Wooden_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b7cd703bfb101f4489fce92b8bbf68e1 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Organic_Liquid_Wooden_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b7cd703bfb101f4489fce92b8bbf68e1' -> (Import Result ID: '030770c148b6bdddd329fce3ef5692e7') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a583e63f9ce56b6f287a290aa5456a1a DependenciesID=38fad5a712bbd067f974bc02e518181f StaticDependenciesID=7e4ac8123cebaca1b8b8419d2d55ad74 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.6370456Z
+  Time since last request: 0.0000477 seconds.
+  importAddress: GUID: 7e5745afffbcd0e4aaa8fce19523a3d2 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Thick_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7e5745afffbcd0e4aaa8fce19523a3d2 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Thick_Generic_2.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7e5745afffbcd0e4aaa8fce19523a3d2' -> (Import Result ID: '2b49ccf335d4d06a4d20032b9407f056') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70252ac2921a13a686701149ec5147fd DependenciesID=7740c0fbbc4fb2fdd37a5fc87b9e99d8 StaticDependenciesID=3f301c56a250dfcd2c630aacd4775f93 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.6722276Z
+  Time since last request: 0.0036249 seconds.
+  importAddress: GUID: ec831c2536d30374dbf768096ce241a9 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy/SFX_UI_Click_Organic_Crispy_Generic_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec831c2536d30374dbf768096ce241a9 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy/SFX_UI_Click_Organic_Crispy_Generic_Select_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec831c2536d30374dbf768096ce241a9' -> (Import Result ID: '13926f930a15a9d02a99b6772f9a0ee8') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b6f038e1333f4efdb1f036e2828f86f DependenciesID=7ba80f6c7bf5788001e03f8ae707858d StaticDependenciesID=122d3e53931b3281b2a54060e434bed0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.7213108Z
+  Time since last request: 0.0013912 seconds.
+  importAddress: GUID: 41c5c2b983676c14abbebce504e00d9a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Organic_Pop_Thin_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 41c5c2b983676c14abbebce504e00d9a - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Pop/SFX_UI_Click_Organic_Pop_Thin_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 41c5c2b983676c14abbebce504e00d9a' -> (Import Result ID: 'b656e6e8292bc18b4c2da00b8c43de2f') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bc01f656ff401d311e612d7a84e66ac7 DependenciesID=cd3f926d40f698ac0c410a31c0a06edd StaticDependenciesID=02e2a6b19745dea1715aee050d20dcce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.7670852Z
+  Time since last request: 0.000483 seconds.
+  importAddress: GUID: ec0edce0a6c4a6b4f86ff25affdf7f10 - Path: Assets/Free UI Click Sound Effects Pack/Artwork.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ec0edce0a6c4a6b4f86ff25affdf7f10 - Path: Assets/Free UI Click Sound Effects Pack/Artwork.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ec0edce0a6c4a6b4f86ff25affdf7f10' -> (Import Result ID: '3c17965e6884ca8fa1aad03af6146e3b') in 0.156 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6221d667af571d6f3fa49042ab06ed1 DependenciesID=3eec442210b2824906efb0abe81ee395 StaticDependenciesID=6fba23a36bc634f94fc87135ce479ecd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:20.9299387Z
+  Time since last request: 0.0000788 seconds.
+  importAddress: GUID: 087224dd7ec352f42a3b950a07009a88 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Metallic_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 087224dd7ec352f42a3b950a07009a88 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Button/SFX_UI_Button_Organic_Plastic_Metallic_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 087224dd7ec352f42a3b950a07009a88' -> (Import Result ID: '453c12ba292ef20109bd94452af8a384') in 0.062 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ea583989037bbd2316ab7a42a3cbb5a6 DependenciesID=7f1c6be68013fa44f1b297be1e2ad683 StaticDependenciesID=84704386096f96e1f7d7df18e84753f5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:21.0066006Z
+  Time since last request: 0.0001136 seconds.
+  importAddress: GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Sharp_Single_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Liquid/SFX_UI_Click_Designed_Liquid_Sharp_Single_Generic_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9abb3a81b78d7cb4e8e1e42cad3709ef' -> (Import Result ID: '07cd52fccee92796e5ffd02a3f95ec57') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fa7484df3f12491129aaacab984937f2 DependenciesID=877eec71feda47580abe0640c8e690e3 StaticDependenciesID=ef709b6c7e524a04d487cca42a2eef25 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:21.0913666Z
+  Time since last request: 0.0068596 seconds.
+  importAddress: GUID: 69dab33ce4f44e841848212dede5e1ea - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 69dab33ce4f44e841848212dede5e1ea - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Crispy - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 69dab33ce4f44e841848212dede5e1ea' -> (Import Result ID: '1484af6cd9f5295ce76b0af8d1948730') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=138a6048a95beb7cac94bf914d27203e DependenciesID=61cee263c15c15ed2119eed21629d602 StaticDependenciesID=3ba1dfc45818a3bb1f75d886458b75bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:50:21.1485506Z
+  Time since last request: 0.0020855 seconds.
+  importAddress: GUID: c1a8a065461a5aa4db4b1d93bc718658 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Boxy_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c1a8a065461a5aa4db4b1d93bc718658 - Path: Assets/Free UI Click Sound Effects Pack/AUDIO/Plastic/SFX_UI_Click_Organic_Plastic_Boxy_Negative_1.wav - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c1a8a065461a5aa4db4b1d93bc718658' -> (Import Result ID: '11333124ab1bf299bbd543ad31fca1b8') in 0.132 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=baf555cdba8ace2ec4da7f83dbe7c9f2 DependenciesID=452b28f86333d0402bd581107aad845d StaticDependenciesID=b4b4b22a7945c0b6752aa71494d70b46 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.78 ms, found 4 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 0 unused Assets / (0 B). Loaded Objects now: 4361.
+Memory consumption went from 235.6 MB to 235.6 MB.
+Total: 45.688900 ms (FindLiveObjects: 0.967200 ms CreateObjectMapping: 1.283200 ms MarkObjects: 43.416200 ms  DeleteObjects: 0.019700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-07-31T20:55:16.2600487Z
+  Time since last request: 294.97697310000001 seconds.
+  importAddress: GUID: 654fdbdf475e0d14495e9857d4c41afb - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Rectangle 18.png - Importer: PreviewImporter
+Importing 'GUID: 654fdbdf475e0d14495e9857d4c41afb - Path: Assets/Elementos_MultiSabios/Pantalla_pregunta/Rectangle 18.png - Importer: PreviewImporter' with importer (PreviewImporter)
